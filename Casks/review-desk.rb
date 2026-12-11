@@ -15,7 +15,7 @@ cask "review-desk" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   # scripts/package.sh archives the versioned staging directory via `ditto --keepParent`,
   # so the app bundle lives inside `review-desk-#{version}-macos-#{arch}/` inside the zip.
